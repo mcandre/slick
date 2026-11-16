@@ -1,8 +1,12 @@
 # slick: a CI-ready shell language syntax checker
 
-[![go.dev reference](https://img.shields.io/badge/go.dev-reference-007d9c?logo=go&logoColor=white)](https://pkg.go.dev/github.com/mcandre/slick) [![Test](https://github.com/mcandre/slick/actions/workflows/test.yml/badge.svg)](https://github.com/mcandre/slick/actions/workflows/test.yml) [![license](https://img.shields.io/badge/license-BSD-0)](LICENSE.md)
+![Project abandoned](https://badgen.net/static/project/Abandonware/?icon=awesome) [![CI/CD](https://badgen.net/github/checks/mcandre/slick?icon=github)](https://github.com/mcandre/slick/actions) [![License](https://badgen.net/static/license/BSD/ab2b29?icon=freebsd)](LICENSE.md)
 
 ![squirtle squad](squirtle-squad.png)
+
+# ABANDONED
+
+[ShellCheck](https://www.shellcheck.net/) ain't perfect, but it's the best we got.
 
 # SUMMARY
 
